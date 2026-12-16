@@ -852,6 +852,7 @@
     <comp lib="1" loc="(460,90)" name="AND Gate">
       <a name="width" val="32"/>
     </comp>
+    <comp lib="1" loc="(470,1430)" name="NOT Gate"/>
     <comp lib="1" loc="(480,640)" name="NOT Gate"/>
     <comp lib="1" loc="(810,840)" name="XOR Gate">
       <a name="size" val="30"/>
@@ -921,31 +922,31 @@
       <a name="shift" val="ar"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="6" loc="(1121,116)" name="Text">
+    <comp lib="6" loc="(1120,115)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Affichage de S et récupération des flags N et Z"/>
     </comp>
-    <comp lib="6" loc="(1598,1152)" name="Text">
+    <comp lib="6" loc="(1595,1150)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Note 2: assume that shift &gt; 0 for LSL and LSR"/>
     </comp>
-    <comp lib="6" loc="(1636,620)" name="Text">
+    <comp lib="6" loc="(1635,620)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Flag C"/>
     </comp>
-    <comp lib="6" loc="(1665,368)" name="Text">
+    <comp lib="6" loc="(1665,365)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Affichage des flags"/>
     </comp>
-    <comp lib="6" loc="(1799,1160)" name="Text">
+    <comp lib="6" loc="(1795,1160)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Note: for ROR, C = N"/>
     </comp>
-    <comp lib="6" loc="(411,1276)" name="Text">
+    <comp lib="6" loc="(410,1275)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Cas particulier affichage "/>
     </comp>
-    <comp lib="6" loc="(425,44)" name="Text">
+    <comp lib="6" loc="(425,40)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Règles affichage"/>
     </comp>
@@ -953,7 +954,7 @@
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Valeurs initiales et constantes"/>
     </comp>
-    <comp lib="6" loc="(960,716)" name="Text">
+    <comp lib="6" loc="(960,715)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Flag V"/>
     </comp>
@@ -1141,7 +1142,7 @@
     <wire from="(400,380)" to="(400,390)"/>
     <wire from="(400,380)" to="(410,380)"/>
     <wire from="(410,1410)" to="(410,1430)"/>
-    <wire from="(410,1430)" to="(500,1430)"/>
+    <wire from="(410,1430)" to="(440,1430)"/>
     <wire from="(410,1490)" to="(410,1510)"/>
     <wire from="(410,1510)" to="(500,1510)"/>
     <wire from="(410,180)" to="(410,190)"/>
@@ -1166,6 +1167,7 @@
     <wire from="(450,310)" to="(490,310)"/>
     <wire from="(450,370)" to="(490,370)"/>
     <wire from="(460,90)" to="(480,90)"/>
+    <wire from="(470,1430)" to="(500,1430)"/>
     <wire from="(480,640)" to="(500,640)"/>
     <wire from="(700,900)" to="(760,900)"/>
     <wire from="(700,940)" to="(760,940)"/>

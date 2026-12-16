@@ -98,25 +98,7 @@ end type_architecture;
 </a>
     </tool>
   </lib>
-  <lib desc="#TCL" name="7">
-    <tool name="TclGeneric">
-      <a name="content">library ieee;
-use ieee.std_logic_1164.all;
-
-entity TCL_Generic is
-  port(
-    --Insert input ports below
-    horloge_i  : in  std_logic;                    -- input bit example
-    val_i      : in  std_logic_vector(3 downto 0); -- input vector example
-
-	  --Insert output ports below
-    max_o      : out std_logic;                    -- output bit example
-    cpt_o      : out std_logic_Vector(3 downto 0)  -- output vector example
-  );
-end TCL_Generic;
-</a>
-    </tool>
-  </lib>
+  <lib desc="#TCL" name="7"/>
   <lib desc="#Base" name="8">
     <tool name="Text Tool">
       <a name="font" val="SansSerif plain 12"/>
@@ -172,10 +154,6 @@ end TCL_Generic;
       <a name="label" val="Update_Mask"/>
       <a name="width" val="4"/>
     </comp>
-    <comp lib="0" loc="(530,100)" name="Ground">
-      <a name="facing" val="west"/>
-      <a name="width" val="4"/>
-    </comp>
     <comp lib="0" loc="(560,100)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -183,6 +161,59 @@ end TCL_Generic;
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
-    <wire from="(530,100)" to="(560,100)"/>
+    <comp lib="4" loc="(400,300)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="APSR"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="1" loc="(330,80)" name="AND Gate">
+      <a name="size" val="50"/>
+      <a name="width" val="4"/>
+      <a name="label" val="M_et_F"/>
+    </comp>
+    <comp lib="1" loc="(300,240)" name="NOT Gate">
+      <a name="size" val="30"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="1" loc="(360,260)" name="AND Gate">
+      <a name="size" val="50"/>
+      <a name="width" val="4"/>
+      <a name="label" val="nonM_et_Q"/>
+    </comp>
+    <comp lib="1" loc="(430,190)" name="OR Gate">
+      <a name="size" val="50"/>
+      <a name="width" val="4"/>
+    </comp>
+    <wire from="(210,60)" to="(240,60)"/>
+    <wire from="(240,60)" to="(280,60)"/>
+    <wire from="(210,100)" to="(280,100)"/>
+    <wire from="(240,60)" to="(240,240)"/>
+    <wire from="(240,240)" to="(270,240)"/>
+    <wire from="(300,240)" to="(310,240)"/>
+    <wire from="(460,330)" to="(480,330)"/>
+    <wire from="(480,330)" to="(480,420)"/>
+    <wire from="(290,420)" to="(480,420)"/>
+    <wire from="(290,280)" to="(290,420)"/>
+    <wire from="(290,280)" to="(310,280)"/>
+    <wire from="(330,80)" to="(350,80)"/>
+    <wire from="(350,80)" to="(350,170)"/>
+    <wire from="(350,170)" to="(380,170)"/>
+    <wire from="(360,260)" to="(370,260)"/>
+    <wire from="(370,210)" to="(370,260)"/>
+    <wire from="(370,210)" to="(380,210)"/>
+    <wire from="(430,190)" to="(440,190)"/>
+    <wire from="(440,190)" to="(440,290)"/>
+    <wire from="(380,290)" to="(440,290)"/>
+    <wire from="(380,290)" to="(380,330)"/>
+    <wire from="(380,330)" to="(400,330)"/>
+    <wire from="(480,100)" to="(480,330)"/>
+    <wire from="(480,100)" to="(560,100)"/>
+    <wire from="(210,140)" to="(220,140)"/>
+    <wire from="(220,140)" to="(220,370)"/>
+    <wire from="(220,370)" to="(400,370)"/>
+    <wire from="(210,180)" to="(230,180)"/>
+    <wire from="(230,180)" to="(230,450)"/>
+    <wire from="(230,450)" to="(430,450)"/>
+    <wire from="(430,390)" to="(430,450)"/>
   </circuit>
 </project>
